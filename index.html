@@ -103,22 +103,22 @@ footer{text-align:center;padding:60px 6vw;color:var(--mut);font-size:.85rem}
   <div class="tag">03 · FEATURED PROJECT</div><h2>NEXVISION <span>// Edge AI Vision</span></h2>
   <div class="proj">
     <div>
-      <span class="badge">● IN PROGRESS</span>
-      <p style="margin:16px 0;font-size:1.08rem">A camera on a ~₹1,000 <b>ESP32-S3</b> that classifies parts as <b style="color:#34d399">PASS</b> or <b style="color:#f87171">DEFECT</b> in real time, fully on-chip. No PC, no GPU, no cloud.</p>
+      <span class="badge">● DESIGN STAGE</span>
+      <p style="margin:16px 0;font-size:1.08rem">A proposed ultra-low-cost <b>ESP32-S3</b> Edge AI vision inspection system for automotive quality checks, giving a <b style="color:#34d399">PASS</b> / <b style="color:#f87171">ALERT</b> indication. AI inference is proposed to run on-device, with no PC, GPU or cloud inference; an optional Raspberry Pi handles monitoring, logging and trend analysis only. Implementation and validation are pending.</p>
       <table>
         <tr><th>TARGET</th><th>GOAL</th><th>MEASURED</th></tr>
         <tr><td>Accuracy</td><td>&gt; 95%</td><td>—</td></tr>
         <tr><td>Latency</td><td>&lt; 1 s</td><td>—</td></tr>
-        <tr><td>Cost / unit</td><td>≈ ₹2,100</td><td>—</td></tr>
+        <tr><td>Cost / unit (indicative)</td><td>≈ ₹1,815–₹3,020</td><td>—</td></tr>
       </table>
       <div class="btns"><a class="btn p" href="https://github.com/rahulsug26ec-bit/visai-2027-edge-ai-vision" target="_blank" rel="noopener">Explore repo</a></div>
     </div>
     <div class="flow">
       <div class="node">📷 <b>OV2640</b> capture</div><div class="arrow"></div>
       <div class="node">⚙️ <b>ESP32-S3</b> resize 96×96</div><div class="arrow"></div>
-      <div class="node">🧠 <b>int8 CNN</b> on-chip</div><div class="arrow"></div>
-      <div class="node">🟢🔴 LED · buzzer · OLED</div><div class="arrow"></div>
-      <div class="node">📡 <b>MQTT</b> → dashboard</div>
+      <div class="node">🧠 <b>quantised CNN</b> on-chip (proposed)</div><div class="arrow"></div>
+      <div class="node">🟢 PASS · 🔴 ALERT · 🟡 manual check</div><div class="arrow"></div>
+      <div class="node">📡 <b>MQTT</b> → optional RPi monitor</div>
     </div>
   </div>
 </section>
@@ -127,9 +127,9 @@ footer{text-align:center;padding:60px 6vw;color:var(--mut);font-size:.85rem}
   <div class="tag">04 · ENGINEERING LOG</div><h2>Build <span>timeline</span></h2>
   <div class="time">
     <div><small>DEC 2026</small><p>Studied Ashok Leyland PS 01, designed the system, submitted the idea to VISAI 2027.</p></div>
-    <div><small>JAN 2027</small><p>GitHub portfolio and project repo live. Parts and toolchain setup started.</p></div>
+    <div><small>JAN 2027</small><p>GitHub portfolio and project repo live. System architecture and hardware selection (design stage).</p></div>
     <div class="todo"><small>JAN–FEB 2027</small><p>Camera bring-up → dataset → model training → on-chip inference.</p></div>
-    <div class="todo"><small>24 FEB 2027</small><p>Prototype, measured results and demo at VISAI 2027.</p></div>
+    <div class="todo"><small>24 FEB 2027</small><p>VISAI 2027 presentation. Prototype and measured results only if built and tested by then.</p></div>
   </div>
 </section>
 
